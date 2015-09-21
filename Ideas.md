@@ -28,9 +28,9 @@ In the adolescence phase is where it would start to gain some traits depending o
        1.  a. plastic
           1.  i. the type used in making game boy colors (or that type that comes out of the 3D printer that I forget the name of.) Will be use protect the inside as an outer shell.
       1.   b. Glass
-           ii. Tempered glass to protect the little LDC display
+          1.  ii. Tempered glass to protect the little LDC display
       1.   c. rubber
-           iii. For the buttons such as the reset button, choose button, on/off button
+          1.  iii. For the buttons such as the reset button, choose button, on/off button
   *   II. Sensors
        1.  a. Step Counter (main mechanic)
          1.   i. The Step counter will be used for most of the mechanics
