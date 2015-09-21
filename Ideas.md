@@ -8,4 +8,5 @@ You get a baby creature that you must raise and care for until it grows up. You 
  The Idea of an MMORPG;
 You create a character, and you go on an adventure that you get to choose
 
-1. 
+1. The "Tamagachi"
+    a. An LCD display
