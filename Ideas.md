@@ -12,15 +12,15 @@ You create a character, and you go on an adventure that you get to choose. Resul
  Your pet;
 In the adolescence phase is where it would start to gain some traits depending on how you treat it. As you help your pet grow out of the adolescence phase, you will be able to take with you on an adventure. Depending on how you raised it, that will have a small start effect on it's personality. The pet may have 1 out of 3 personalities/traits (for now). It can be aggressive, cunning, or preservative. Aggressive means when it encounters a monster, it sometimes not listen to you and fight whatever is in it's way. If it's in front of the boss, it would fight it full frontal assault but may get an attack boost. A cunning pet would sometimes avoid confrontation when it approaches a monster. It can also find a way to go around an obstacle or even hack the treasure chests to get more exp. A preservative pet would have more health and block some attacks by the monsters. 
 
-1.) Who is it for?
-    I. for boys and girls ages 8+
-    II. For all demographics
-    III. possibly for teens going into high school and college
-2.) What is it for?
-    I. An entertainment toy
-        a. As you walk to where your destination may lead, at the same time you will be raising your pet and having fun.
-        b. Hoping that you won't run into a dangerous obstacle where your pet may get hurt or die.
-        c. Lets say you walk around in the city and you may come across a person who also has the toy, then you may team up together to take down that boss or obstacle that is in your path.
+* 1.) Who is it for?
+    1. I. for boys and girls ages 8+
+    1. II. For all demographics
+    1. III. possibly for teens going into high school and college
+* 2.) What is it for?
+    1. I. An entertainment toy
+       1.  a. As you walk to where your destination may lead, at the same time you will be raising your pet and having fun.
+       1.  b. Hoping that you won't run into a dangerous obstacle where your pet may get hurt or die.
+       1.  c. Lets say you walk around in the city and you may come across a person who also has the toy, then you may team up together to take down that boss or obstacle that is in your path.
     II. Challenging Times
         a.If there was an obstacle that you had to pass on because it was too difficult, you can go back with a group to overcome it or come back to it when your pet has grown a bit stronger.
 3.) Materials and Sensors
