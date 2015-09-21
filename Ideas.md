@@ -21,32 +21,32 @@ In the adolescence phase is where it would start to gain some traits depending o
        1.  a. As you walk to where your destination may lead, at the same time you will be raising your pet and having fun.
        1.  b. Hoping that you won't run into a dangerous obstacle where your pet may get hurt or die.
        1.  c. Lets say you walk around in the city and you may come across a person who also has the toy, then you may team up together to take down that boss or obstacle that is in your path.
-    II. Challenging Times
-        a.If there was an obstacle that you had to pass on because it was too difficult, you can go back with a group to overcome it or come back to it when your pet has grown a bit stronger.
-3.) Materials and Sensors
-    I. Materials
-        a. plastic
-           i. the type used in making game boy colors (or that type that comes out of the 3D printer that I forget the name of.) Will be use protect the inside as an outer shell.
-        b. Glass
+   1.  II. Challenging Times
+        1. a.If there was an obstacle that you had to pass on because it was too difficult, you can go back with a group to overcome it or come back to it when your pet has grown a bit stronger.
+* 3.) Materials and Sensors
+    1. I. Materials
+       1.  a. plastic
+          1.  i. the type used in making game boy colors (or that type that comes out of the 3D printer that I forget the name of.) Will be use protect the inside as an outer shell.
+      1.   b. Glass
            ii. Tempered glass to protect the little LDC display
-        c. rubber
+      1.   c. rubber
            iii. For the buttons such as the reset button, choose button, on/off button
-    II. Sensors
-        a. Step Counter (main mechanic)
-           i. The Step counter will be used for most of the mechanics
-              A. As you walk with the pet, it will grow a little every 500 steps or so
-              B. The steps you take in the path you chose will use a chance mechanic; maybe with an array or something that activated something at random and chooses a difficulty that will add up or result as an encounter.
-              C. Will be used together with the sound or something that indicates something has happened.
-4.) Programming and LCD display
-     I. Programming
-        a. may consist of many arrays and if statements
-        b. (example 1) If you walk up to a split path, It will ask you which path to choose with an illustration of 2 options. An if statement will activate depending on the button you pressed indicated which path you chose. So within that If statement, it will have more questions along the way depending on the amount of steps you took to get to it. 
-        c. (example 2) Lets say you chose a path along the beach shore, you come across an evil crab monster that is hiding in a crevice holding a treasure box, you decide to fight it with your pet and win, when you get to the treasure an array would activate that will dictate how much experience you will get for your pet. The experience will help your pet grow a bit more.
-     II. LCD 
-        a. The LCD would display the pet's name, hp, and steps taken.
-        b. It would also display a picture of a path to choose when you encounter it
-        c. it would show a little pic of a monster that you may have encountered or when it is fighting. 
-        d.
+  *   II. Sensors
+       1.  a. Step Counter (main mechanic)
+         1.   i. The Step counter will be used for most of the mechanics
+            1.   A. As you walk with the pet, it will grow a little every 500 steps or so
+            1.   B. The steps you take in the path you chose will use a chance mechanic; maybe with an array or something that activated something at random and chooses a difficulty that will add up or result as an encounter.
+            1.   C. Will be used together with the sound or something that indicates something has happened.
+* 4.) Programming and LCD display
+    1.  I. Programming
+      1.   a. may consist of many arrays and if statements
+      1.   b. (example 1) If you walk up to a split path, It will ask you which path to choose with an illustration of 2 options. An if statement will activate depending on the button you pressed indicated which path you chose. So within that If statement, it will have more questions along the way depending on the amount of steps you took to get to it. 
+      1.   c. (example 2) Lets say you chose a path along the beach shore, you come across an evil crab monster that is hiding in a crevice holding a treasure box, you decide to fight it with your pet and win, when you get to the treasure an array would activate that will dictate how much experience you will get for your pet. The experience will help your pet grow a bit more.
+  1.    II. LCD 
+      1.   a. The LCD would display the pet's name, hp, and steps taken.
+      1.   b. It would also display a picture of a path to choose when you encounter it
+      1.   c. it would show a little pic of a monster that you may have encountered or when it is fighting. 
+      1.   d.
 
         
    
