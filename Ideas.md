@@ -55,9 +55,10 @@ In the adolescence phase is where it would start to gain some traits depending o
       1.   a. Can mainly be used to make long walks to the bus a little more entertaining or whenever you have to wait, you can feed your pet. May even help kids become a little more active rather than play games in doors.
 * 6.) How does it work
    1.   I. Tamagachi
-      1.   a. 
-            
+      1.   a. Take care of a virtual pet until it gets to the teenage stage.
    1.   II. Digimon
+      1.   a. Use a virtual pet to fight against monsters. The pet can evolve and become stronger as it battles and grows.
+   1.   III. Tamagachi quest takes both of those concepts and you can take it with on a virtual journey. Like an RGP almost.
       
    
 
