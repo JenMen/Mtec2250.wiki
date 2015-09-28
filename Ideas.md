@@ -58,7 +58,8 @@ In the adolescence phase is where it would start to gain some traits depending o
       1.   a. Take care of a virtual pet until it gets to the teenage stage.
    1.   II. Digimon
       1.   a. Use a virtual pet to fight against monsters. The pet can evolve and become stronger as it battles and grows.
-   1.   III. Tamagachi quest takes both of those concepts and you can take it with on a virtual journey. Like an RGP almost.
+   1.   III. Tamagachi quest
+      1.   a. Takes both of those concepts and you can take it with on a virtual journey. Like an RGP almost.
       
    
 
