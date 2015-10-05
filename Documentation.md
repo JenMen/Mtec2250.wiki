@@ -1,2 +1,2 @@
-# Digi Quest Link
+# Digi Quest
 [Digi Quest Link](Digi  Quest.pptx)
