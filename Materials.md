@@ -4,3 +4,6 @@ From what I have researched, I need:
 * The accelerometer
 * A micro SD and adapter to record the steps
 * An SD shield
+* LCD screen
+* Arduino Uno
+* 
