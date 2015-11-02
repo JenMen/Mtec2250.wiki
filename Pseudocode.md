@@ -23,6 +23,29 @@ Start Game
            Evolution 
    End 
 
-  Monster has a chance to appear in the road
+  Start if statement
+    
+     Monster has a chance to appear in the road
+       
+         If fight is chosen
+               
+             Do 
+                  (attack monster)
+             else 
+                  digi is getting hurt
+             end nested if statement
+
+        If run is chosen
+            
+             Do 
+                 (run the 1-5 chance times bondage)
+             If 
+                 the chance was selected then you get away
+        If Sneak is chosen
+     
+             Do 
+                (run the 1-5 chance times bondage)
+             If 
+                 the chance was selected then you are successful and you gain sneak points  
 
 
