@@ -39,6 +39,7 @@ Start Game
             
              Do 
                  (run the 1-5 chance times bondage)
+                 (go back to the last checkpoint)
              If 
                  the chance was selected then you get away
         If Sneak is chosen
@@ -47,5 +48,5 @@ Start Game
                 (run the 1-5 chance times bondage)
              If 
                  the chance was selected then you are successful and you gain sneak points  
-
+      
 
