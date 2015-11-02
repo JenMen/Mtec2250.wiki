@@ -16,9 +16,13 @@ Start Game
 
   End Counter
 
-  Start
-    When (s) = 2000
+   Start
+    Eevery (s) = 1000
      
       Do
            Evolution 
    End 
+
+  Monster has a chance to appear in the road
+
+
