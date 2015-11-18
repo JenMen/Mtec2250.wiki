@@ -13,7 +13,8 @@ The accelerometer works by connecting it to the Arduino. You the wire the power 
 * Diagram of connecting to Arduino
 
 * Arduino Starting Code:
-//Start//
+
+**//Start//**
 
  const int analX = 1;
 const int analY = 2;
@@ -76,5 +77,7 @@ int Z = map(aZ, 0, 300, 0, 50);
   delay(100);
 }
 
-//End//
+
+**//End//**
+
 * Any Issues or quirks with the sensor
