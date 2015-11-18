@@ -4,6 +4,7 @@
 * What does the component do?
 
 **The Accelerometer:**
+
 Is a small device that measures the acceleration of the X,Y and Z axis. It can calculate the position and speed at which the accelerometer moves.
 
 * How the sensor works?
