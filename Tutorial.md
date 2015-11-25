@@ -1,5 +1,4 @@
 
-* Image of component
 
 **The Accelerometer:**
 
@@ -9,8 +8,6 @@ Is a small device that measures the acceleration of the X,Y and Z axis. It can c
 **The Sensor:**
 
 The accelerometer works by connecting it to the Arduino. You the wire the power wire to the 5v, in this case it's the yellow wire and you wire the ground pin to the ground, which is the black wire onto the Arduino. Then the last three wires which will be used to measure the X,Y and Z axis into the analog pins so that the Arduino can read them.  
-
-* Diagram of connecting to Arduino
 
 * Arduino Starting Code:
 
@@ -80,4 +77,8 @@ The accelerometer works by connecting it to the Arduino. You the wire the power 
 
 **//End//**
 
+*How It is integrated:
+
+The sensor will be the main component in making the DigiQuest work. The game will revolve around counting the steps of the person holding the system as they walk. It will help progress the story and help make the digi grow and soon be able to take care of itself. When you have taken enough steps and made the right choices, it will be able to reach the end of the game. 
+ 
 * Any Issues or quirks with the sensor
