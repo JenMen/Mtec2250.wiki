@@ -81,4 +81,10 @@ The accelerometer works by connecting it to the Arduino. You the wire the power 
 
 The sensor will be the main component in making the DigiQuest work. The game will revolve around counting the steps of the person holding the system as they walk. It will help progress the story and help make the digi grow and soon be able to take care of itself. When you have taken enough steps and made the right choices, it will be able to reach the end of the game. 
  
-* Any Issues or quirks with the sensor
+* Any Issues or quirks with the sensor:
+
+Getting the step counter to actually count your steps and not just a vibration is pretty complicated to figure out. Sometimes it will count a step but it also counts a shift of movement in the Y-axis. Getting it precise will be a challenge but it is possible.
+
+[Diagram](https://github.com/JenMen/Mtec2250/blob/master/AccelerometerDiagram_bb.jpg)
+
+[Picture](https://github.com/JenMen/Mtec2250/blob/master/AccelerometerPic.jpg)
