@@ -92,4 +92,5 @@ Getting the step counter to actually count your steps and not just a vibration i
 Final Section: 
 
          Documentation:
-         1. The Digi quest is a little game device that allows you `
+             -Intentions
+         1. The Digi quest is a little game device that allows you play a game that requires you to walk with it to progress the game. You carry it in your pocket and it will have 3 buttons on it. 1 was supposed to be the on/off button, 2nd and 3rd for other options such as selecting 'yes' or 'no', or selecting 'fight' or 'don't fight'.
