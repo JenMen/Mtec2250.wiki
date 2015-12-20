@@ -88,3 +88,8 @@ Getting the step counter to actually count your steps and not just a vibration i
 [Diagram](https://github.com/JenMen/Mtec2250/blob/master/AccelerometerDiagram_bb.jpg)
 
 [Picture](https://github.com/JenMen/Mtec2250/blob/master/AccelerometerPic.jpg)
+
+Final Section: 
+
+         Documentation:
+         1. The Digi quest is a little game device that allows you `
