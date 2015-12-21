@@ -93,4 +93,8 @@ Final Section:
 
          Documentation:
              -Intentions
-         1. The Digi quest is a little game device that allows you play a game that requires you to walk with it to progress the game. You carry it in your pocket and it will have 3 buttons on it. 1 was supposed to be the on/off button, 2nd and 3rd for other options such as selecting 'yes' or 'no', or selecting 'fight' or 'don't fight'.
+         1. The Digi quest is a little game device that allows you play a game that requires you to walk with it to progress the game. You carry it in your pocket and it will have 3 buttons on it. 1 was supposed to be the on/off button, 2nd and 3rd for other options such as selecting "yes" or "no", or selecting "fight" or "dont fight". So as you feed and fight with the digi, it will grow and become more bonded with you, which will have more chances of succeeding in battle. 
+         2. Once you reach a certain number of steps (here would be 100steps), you would make it to the end and depending on the bond, you would get a different ending.
+             -Problems
+         1. The main problems I had was with the accelerometer. The threshold was pretty challenging. I was only able to get the range for when it was idle, and was able to print the y-axis. Instead I used a button to count my steps and progress the game.
+         2.Another problem
