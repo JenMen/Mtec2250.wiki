@@ -92,7 +92,7 @@ Getting the step counter to actually count your steps and not just a vibration i
 
 
 **Final Section:**
-
+(I don't knwo why this section comes out in this lame grey block form. sorry.)
 
     **Documentation:**
 
@@ -116,6 +116,7 @@ Getting the step counter to actually count your steps and not just a vibration i
 
 
          3. I also had a problem with uploading thing to git hub from my desktop repository, I made a video that shows what I was testing, when I try to commit it and sync it, it says it can't open because it needs an application to open it in github, so instead I will email it to you. 
+
 
 
              **-Conclusion**
