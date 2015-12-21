@@ -92,7 +92,7 @@ Getting the step counter to actually count your steps and not just a vibration i
 
 
 **Final Section:**
-(I don't knwo why this section comes out in this lame grey block form. sorry.)
+(I don't know why this section comes out in this lame grey block form. sorry.)
 
     **Documentation:**
 
