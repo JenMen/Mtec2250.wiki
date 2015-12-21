@@ -89,27 +89,16 @@ Getting the step counter to actually count your steps and not just a vibration i
 
 [Picture](https://github.com/JenMen/Mtec2250/blob/master/AccelerometerPic.jpg)
 
-**Final Section: **
+** Final Section: **
 ***
-
        **  Documentation:**
-
              **-Intentions**
-
          1. The Digi quest is a little game device that allows you play a game that requires you to walk with it to progress the game. You carry it in your pocket and it will have 3 buttons on it. 1 was supposed to be the on/off button, 2nd and 3rd for other options such as selecting "yes" or "no", or selecting "fight" or "dont fight". So as you feed and fight with the digi, it will grow and become more bonded with you, which will have more chances of succeeding in battle.
- 
          2. Once you reach a certain number of steps (here would be 100steps), you would make it to the end and depending on the bond, you would get a different ending.
-
             ** -Problems**
-
          1. The main problems I had was with the accelerometer. The threshold was pretty challenging. I was only able to get the range for when it was idle, and was able to print the y-axis. Instead I used a button to count my steps and progress the game.
-
          2.Another problem I had was with the LCD screen, I had problems getting it to print out the way i wanted. There were some words that printed out on top of other things. 
-
          3. I also had a problem with uploading thing to git hub from my desktop repository, I made a video that shows what I was testing, when I try to commit it and sync it, it says it can't open because it needs an application to open it in github, so instead I will email it to you. 
-
              ** -Conclusion**
-        
           1. Other than all the other problems, I was able to give it an ending and was able to figure out the wiring of the arduino to the breadboard. I gotten a little better at the programming aspect and the resistors.
-        
           2.  I also gotten better at 3D printing shapes and modeling things to make it convenient. I was able to 3D print a small "Device" to show how it would look like if it was real.
